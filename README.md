@@ -122,7 +122,7 @@ The full column dictionary is in [the README delivered with the Premier League f
 - **These 25 matches stand out on purpose**: lopsided corner counts, heavy card counts, finals. Over all the full files, a match averages 9.8 corners and 4.4 bookings.
 - **Cards start later in three files**: Championship in January 2022, Brasileirão in July 2023, Segunda División on March 29, 2026.
 - **February 19 to 25, 2026**: no price was recorded. The matches played in that window have no closing odds.
-- **No 1X2, goal totals or goal handicap here**: they are in separate files, with the same `match_id`.
+- **No 1X2, goal totals or goal handicap here**: they are in separate files, with the same `match_id`: [free sample here](https://github.com/ovignez-hash/football-opening-closing-odds-by-league).
 - **On request only**: timestamped pre-match odds (every move) and live corners odds.
 - **An empty cell means no price.** Nothing is estimated.
 
