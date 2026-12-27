@@ -133,7 +133,7 @@ The full column dictionary is in [the README delivered with the Premier League f
 Sample: free to explore and evaluate.
 Full files: single commercial user. Use the data as you wish, including the models, predictions and products you sell. Redistribution and resale of the files, or of the raw data in another format, are not permitted.
 
-A question before buying: contact@oliviersportsdata.com
+A question or a custom sample: contact@oliviersportsdata.com
 
 Also on [Hugging Face](https://huggingface.co/datasets/oliviersportsdata/Football-Corners-Cards-Opening-Closing-Odds-Pinnacle), with a table viewer, and on [Kaggle](https://www.kaggle.com/datasets/oliviersportsdata/football-corners-cards-odds-pinnacle-sample).
 
